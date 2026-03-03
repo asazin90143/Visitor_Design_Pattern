@@ -10,7 +10,8 @@ Imagine you are looking for a new mobile plan for your smartphone. Three major t
 
 Implement the visitor design pattern based on the given diagram. Refer to this link.
 
-![alt text](image.png)
+<img width="953" height="589" alt="image" src="https://github.com/user-attachments/assets/27af8b30-da1b-4734-b8ff-07c5911dd75e" />
+
 
 Test your codes before the given client program:
 
